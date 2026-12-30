@@ -561,8 +561,8 @@ pub fn max_deviation_fit(fit: &Fit, path: &Path, expanded: &Path) -> Result<i64>
             SegmentKind::Line => {
                 let a = path.pts[seg.source_first - 1];
                 let b = path.pts[seg.source_last];
-                for k in seg.source_first..seg.source_last {
-                    let d2 = deviation_sq(&a, &b, &path.pts[k])?;
+                for p in path.pts.iter().take(seg.source_last).skip(seg.source_first) {
+                    let d2 = deviation_sq(&a, &b, p)?;
                     if d2 > worst {
                         worst = d2;
                     }

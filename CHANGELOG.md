@@ -2,6 +2,23 @@
 
 All notable changes to `camel-codec` are documented here.
 
+## 0.1.2 — 2027-01-01
+
+### Fixed
+
+- Packaging: the published 0.1.1 tarball shipped zero `LICENSE*` files. This
+  version ships `LICENSE-MIT` and `LICENSE-APACHE`. The license field remains
+  `MIT OR Apache-2.0`.
+- Docs: the README pointed at `camel/CODEC.md`, which is outside the crate.
+  The normative spec now ships as in-crate `CODEC.md`, and the README points
+  at that file.
+
+### Changed
+
+- README and RESULTS rewritten for a crates.io reader. No `src/` change.
+  Fitting, expansion, deviation, token vocabulary, and the golden test
+  vectors are unchanged.
+
 ## 0.1.1 — 2026-12-30
 
 ### Fixed
